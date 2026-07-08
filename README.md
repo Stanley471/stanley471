@@ -24,6 +24,8 @@ src="https://img.shields.io/twitter/follow/stanleyjv4?logo=twitter&style=for-the
 
 <b>My GitHub Stats</b>
 
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Stanley471&layout=donut-vertical&langs_count=7)](https://github-stats-extended.vercel.app/api/top-langs?username=Stanley471&layout=donut-vertical&langs_count=7)
+
 <a href="http://www.github.com/stanley471"><img src="https://github-readme-stats.vercel.app/api?username=stanley471&show_icons=true&hide=&count_private=true&title_color=ffffff&text_color=10b981&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="stanley471's GitHub stats" /></a>
 
 <a href="http://www.github.com/stanley471"><img src="https://github-readme-streak-stats.herokuapp.com/?user=stanley471&stroke=10b981&background=1c1917&ring=ffffff&fire=ffffff&currStreakNum=10b981&currStreakLabel=ffffff&sideNums=10b981&sideLabels=10b981&dates=10b981&hide_border=true" /></a>
