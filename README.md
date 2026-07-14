@@ -20,7 +20,6 @@ I'm a 300 level Computer Science student at the University of Nigeria, Nsukka (U
 src="https://img.shields.io/github/followers/stanley471?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a><a href="https://www.x.com/stanleyjv4" target="_blank" rel="noreferrer"><img
 src="https://img.shields.io/twitter/follow/stanleyjv4?logo=twitter&style=for-the-badge&color=0891b2&labelColor=1c1917"
 /></a>
-### Badges
 
 <b>My GitHub Stats</b>
 
