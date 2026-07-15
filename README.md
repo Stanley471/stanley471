@@ -10,16 +10,6 @@ I'm a 300 level Computer Science student at the University of Nigeria, Nsukka (U
 * 👥  I'm looking to collaborate on any web projects
 
 <p align="left">
-<style>
-    table {
-        width: 100%;
-    }
-    td{
-        align-items: center;
-        width: 20%;
-    }
-</style>
-
 <table>
     <tr>
         <td>
@@ -53,7 +43,6 @@ I'm a 300 level Computer Science student at the University of Nigeria, Nsukka (U
             <br>TypeScript
         </td>
     </tr>
-
     <tr>
         <td>
             <a href="https://www.python.org/" target="_blank" rel="noreferrer">
