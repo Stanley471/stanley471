@@ -52,6 +52,7 @@ I'm a 300 level Computer Science student at the University of Nigeria, Nsukka (U
             </a>
             <br>TypeScript
         </td>
+    </tr>
 
     <tr>
         <td>
