@@ -109,6 +109,10 @@ I'm a 300 level Computer Science student at the University of Nigeria, Nsukka (U
     </tr>
     <tr>
         <td>
+<a href="https://dotnet.microsoft.com/en-us/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dot-net-colored.svg" alt=".NET" title=".NET" width="36" height="36" /></a>
+        <br>.NET
+    </td>
+        <td>
             <a href="https://expressjs.com/" target="_blank" rel="noreferrer">
                 <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored-dark.svg" alt="Express" title="Express" width="36" height="36" />
             </a>
