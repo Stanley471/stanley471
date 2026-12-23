@@ -1,12 +1,12 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Stanley Obimma
 =======================================================================================================================================
 
-I'm a 300 level Computer Science student at the University of Nigeria, Nsukka (UNN) with over 3+ years and a passion for building software that solves real business problem. I enjoy designing scalable backend systems, creating intuitive user experiences, and understanding how things work beneath the surface.
+**Full-stack and web3 developer in Lagos, Nigeria.** I write Soroban smart contracts and build web apps that solve real business problems, including stores, membership platforms and the backend systems behind them.
+
+Computer Science, University of Nigeria, Nsukka (class of 2027). Open to freelance work and collaboration.
 
 * 🌍  I'm based in Lagos, Nigeria
 * ✉️  You can contact me at [stanleyobimma4@gmail.com](mailto:stanleyobimma4@gmail.com)
-* 🚀  I'm currently working on [Ctools](http://ctools.xyz)
-* 🧠  I'm currently learning Next.js and Express
 * 👥  I'm looking to collaborate on any web projects
 
 <p align="left">
